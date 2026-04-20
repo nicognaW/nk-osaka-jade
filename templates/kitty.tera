@@ -14,7 +14,7 @@ selection_foreground    #{{ base.hex }}
 selection_background    #{{ rosewater.hex }}
 
 # Cursor colors
-cursor                  #{{ rosewater.hex }}
+cursor                  #{{ peach.hex }}
 cursor_text_color       #{{ base.hex }}
 
 # Scrollbar colors
