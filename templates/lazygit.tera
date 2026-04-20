@@ -1,0 +1,35 @@
+---
+whiskers:
+  version: ^2.9.0
+  filename: "dist/lazygit/osaka-jade.yml"
+accent: "teal"
+---
+gui:
+  theme:
+    activeBorderColor:
+      - '#{{ flavor.colors[accent].hex }}'
+      - bold
+    inactiveBorderColor:
+      - '#{{ subtext0.hex }}'
+    searchingActiveBorderColor:
+      - '#{{ yellow.hex }}'
+    optionsTextColor:
+      - '#{{ blue.hex }}'
+    selectedLineBgColor:
+      - '#{{ surface0.hex }}'
+    inactiveViewSelectedLineBgColor:
+      - '#{{ overlay0.hex }}'
+    cherryPickedCommitFgColor:
+      - '#{{ flavor.colors[accent].hex }}'
+    cherryPickedCommitBgColor:
+      - '#{{ surface1.hex }}'
+    markedBaseCommitFgColor:
+      - '#{{ blue.hex }}'
+    markedBaseCommitBgColor:
+      - '#{{ yellow.hex }}'
+    unstagedChangesColor:
+      - '#{{ red.hex }}'
+    defaultFgColor:
+      - '#{{ text.hex }}'
+authorColors:
+  '*': '#{{ lavender.hex }}'

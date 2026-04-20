@@ -1,0 +1,41 @@
+{
+  "version": "0.1.0",
+  "flavors": {
+    "osaka-jade": {
+      "name": "Osaka Jade",
+      "identifier": "osaka-jade",
+      "emoji": "🪴",
+      "order": 0,
+      "dark": true,
+      "light": false,
+      "colors": {
+        "rosewater": { "name": "Rosewater", "identifier": "rosewater", "order": 0, "accent": true, "hex": "#E2C8C0", "rgb": { "r": 226, "g": 200, "b": 192 }, "hsl": { "h": 14, "s": 37, "l": 82 } },
+        "flamingo": { "name": "Flamingo", "identifier": "flamingo", "order": 1, "accent": true, "hex": "#DCAFA7", "rgb": { "r": 220, "g": 175, "b": 167 }, "hsl": { "h": 9, "s": 43, "l": 76 } },
+        "pink": { "name": "Pink", "identifier": "pink", "order": 2, "accent": true, "hex": "#D2689C", "rgb": { "r": 210, "g": 104, "b": 156 }, "hsl": { "h": 331, "s": 54, "l": 62 } },
+        "mauve": { "name": "Mauve", "identifier": "mauve", "order": 3, "accent": true, "hex": "#B47AD6", "rgb": { "r": 180, "g": 122, "b": 214 }, "hsl": { "h": 278, "s": 53, "l": 66 } },
+        "red": { "name": "Red", "identifier": "red", "order": 4, "accent": true, "hex": "#FF5345", "rgb": { "r": 255, "g": 83, "b": 69 }, "hsl": { "h": 5, "s": 100, "l": 64 } },
+        "maroon": { "name": "Maroon", "identifier": "maroon", "order": 5, "accent": true, "hex": "#C66B64", "rgb": { "r": 198, "g": 107, "b": 100 }, "hsl": { "h": 4, "s": 46, "l": 58 } },
+        "peach": { "name": "Peach", "identifier": "peach", "order": 6, "accent": true, "hex": "#D8A35F", "rgb": { "r": 216, "g": 163, "b": 95 }, "hsl": { "h": 34, "s": 61, "l": 61 } },
+        "yellow": { "name": "Yellow", "identifier": "yellow", "order": 7, "accent": true, "hex": "#E5C736", "rgb": { "r": 229, "g": 199, "b": 54 }, "hsl": { "h": 50, "s": 77, "l": 55 } },
+        "green": { "name": "Green", "identifier": "green", "order": 8, "accent": true, "hex": "#63B07A", "rgb": { "r": 99, "g": 176, "b": 122 }, "hsl": { "h": 138, "s": 33, "l": 54 } },
+        "teal": { "name": "Teal", "identifier": "teal", "order": 9, "accent": true, "hex": "#2DD5B7", "rgb": { "r": 45, "g": 213, "b": 183 }, "hsl": { "h": 169, "s": 67, "l": 51 } },
+        "sky": { "name": "Sky", "identifier": "sky", "order": 10, "accent": true, "hex": "#8CD3CB", "rgb": { "r": 140, "g": 211, "b": 203 }, "hsl": { "h": 173, "s": 45, "l": 69 } },
+        "sapphire": { "name": "Sapphire", "identifier": "sapphire", "order": 11, "accent": true, "hex": "#6EB8C2", "rgb": { "r": 110, "g": 184, "b": 194 }, "hsl": { "h": 187, "s": 41, "l": 60 } },
+        "blue": { "name": "Blue", "identifier": "blue", "order": 12, "accent": true, "hex": "#6A9BC8", "rgb": { "r": 106, "g": 155, "b": 200 }, "hsl": { "h": 209, "s": 46, "l": 60 } },
+        "lavender": { "name": "Lavender", "identifier": "lavender", "order": 13, "accent": true, "hex": "#B8A8E8", "rgb": { "r": 184, "g": 168, "b": 232 }, "hsl": { "h": 255, "s": 58, "l": 78 } },
+        "text": { "name": "Text", "identifier": "text", "order": 14, "accent": false, "hex": "#C1C497", "rgb": { "r": 193, "g": 196, "b": 151 }, "hsl": { "h": 64, "s": 28, "l": 68 } },
+        "subtext1": { "name": "Subtext 1", "identifier": "subtext1", "order": 15, "accent": false, "hex": "#AAB091", "rgb": { "r": 170, "g": 176, "b": 145 }, "hsl": { "h": 72, "s": 16, "l": 63 } },
+        "subtext0": { "name": "Subtext 0", "identifier": "subtext0", "order": 16, "accent": false, "hex": "#909A86", "rgb": { "r": 144, "g": 154, "b": 134 }, "hsl": { "h": 90, "s": 9, "l": 56 } },
+        "overlay2": { "name": "Overlay 2", "identifier": "overlay2", "order": 17, "accent": false, "hex": "#748271", "rgb": { "r": 116, "g": 130, "b": 113 }, "hsl": { "h": 109, "s": 7, "l": 48 } },
+        "overlay1": { "name": "Overlay 1", "identifier": "overlay1", "order": 18, "accent": false, "hex": "#5D6C60", "rgb": { "r": 93, "g": 108, "b": 96 }, "hsl": { "h": 132, "s": 7, "l": 39 } },
+        "overlay0": { "name": "Overlay 0", "identifier": "overlay0", "order": 19, "accent": false, "hex": "#49594E", "rgb": { "r": 73, "g": 89, "b": 78 }, "hsl": { "h": 139, "s": 10, "l": 32 } },
+        "surface2": { "name": "Surface 2", "identifier": "surface2", "order": 20, "accent": false, "hex": "#38493F", "rgb": { "r": 56, "g": 73, "b": 63 }, "hsl": { "h": 145, "s": 13, "l": 25 } },
+        "surface1": { "name": "Surface 1", "identifier": "surface1", "order": 21, "accent": false, "hex": "#2C3B32", "rgb": { "r": 44, "g": 59, "b": 50 }, "hsl": { "h": 144, "s": 15, "l": 20 } },
+        "surface0": { "name": "Surface 0", "identifier": "surface0", "order": 22, "accent": false, "hex": "#223028", "rgb": { "r": 34, "g": 48, "b": 40 }, "hsl": { "h": 146, "s": 17, "l": 16 } },
+        "base": { "name": "Base", "identifier": "base", "order": 23, "accent": false, "hex": "#111C18", "rgb": { "r": 17, "g": 28, "b": 24 }, "hsl": { "h": 158, "s": 24, "l": 9 } },
+        "mantle": { "name": "Mantle", "identifier": "mantle", "order": 24, "accent": false, "hex": "#0C1512", "rgb": { "r": 12, "g": 21, "b": 18 }, "hsl": { "h": 160, "s": 27, "l": 6 } },
+        "crust": { "name": "Crust", "identifier": "crust", "order": 25, "accent": false, "hex": "#08100D", "rgb": { "r": 8, "g": 16, "b": 13 }, "hsl": { "h": 158, "s": 33, "l": 5 } }
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+---
+whiskers:
+  version: ^2.9.0
+  filename: "dist/kitty/osaka-jade.conf"
+---
+# vim:ft=kitty
+## name: Osaka Jade
+## source: omarchy-osaka-jade-theme + Catppuccin Kitty template
+
+# The basic colors
+foreground              #{{ text.hex }}
+background              #{{ base.hex }}
+selection_foreground    #{{ base.hex }}
+selection_background    #{{ rosewater.hex }}
+
+# Cursor colors
+cursor                  #{{ rosewater.hex }}
+cursor_text_color       #{{ base.hex }}
+
+# Scrollbar colors
+scrollbar_handle_color  #{{ overlay2.hex }}
+scrollbar_track_color   #{{ surface1.hex }}
+
+# URL color when hovering with mouse
+url_color               #{{ rosewater.hex }}
+
+# Kitty window border colors
+active_border_color     #{{ lavender.hex }}
+inactive_border_color   #{{ overlay0.hex }}
+bell_border_color       #{{ yellow.hex }}
+
+# OS Window titlebar colors
+wayland_titlebar_color system
+macos_titlebar_color system
+
+# Tab bar colors
+active_tab_foreground   #{{ crust.hex }}
+active_tab_background   #{{ mauve.hex }}
+inactive_tab_foreground #{{ text.hex }}
+inactive_tab_background #{{ mantle.hex }}
+tab_bar_background      #{{ crust.hex }}
+
+# Colors for marks
+mark1_foreground #{{ base.hex }}
+mark1_background #{{ lavender.hex }}
+mark2_foreground #{{ base.hex }}
+mark2_background #{{ mauve.hex }}
+mark3_foreground #{{ base.hex }}
+mark3_background #{{ sapphire.hex }}
+
+# The 16 terminal colors
+color0 #{{ surface1.hex }}
+color8 #{{ surface2.hex }}
+
+color1 #{{ red.hex }}
+color9 #{{ maroon.hex }}
+
+color2 #{{ green.hex }}
+color10 #{{ green.hex }}
+
+color3 #{{ yellow.hex }}
+color11 #{{ peach.hex }}
+
+color4 #{{ blue.hex }}
+color12 #{{ sapphire.hex }}
+
+color5 #{{ pink.hex }}
+color13 #{{ mauve.hex }}
+
+color6 #{{ teal.hex }}
+color14 #{{ sky.hex }}
+
+color7 #{{ subtext1.hex }}
+color15 #{{ text.hex }}

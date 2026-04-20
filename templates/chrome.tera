@@ -1,0 +1,43 @@
+---
+whiskers:
+  version: ^2.9.0
+  filename: "dist/chrome/manifest.json"
+version: "0.1.0"
+accent: "teal"
+---
+{%- macro rgb(c) -%}
+[{{ c.rgb.r }}, {{ c.rgb.g }}, {{ c.rgb.b }}]
+{%- endmacro rgb -%}
+{
+  "manifest_version": 3,
+  "name": "Osaka Jade",
+  "description": "Cool-biased jade-forward browser theme.",
+  "version": "{{ version }}",
+  "icons": {
+    "16": "images/icon16.png",
+    "48": "images/icon48.png",
+    "128": "images/icon128.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": {{ self::rgb(c=crust) }},
+      "frame_inactive": {{ self::rgb(c=crust) }},
+      "frame_incognito": {{ self::rgb(c=surface1) }},
+      "frame_incognito_inactive": {{ self::rgb(c=surface1) }},
+      "bookmark_text": {{ self::rgb(c=text) }},
+      "tab_background_text": {{ self::rgb(c=subtext1) }},
+      "tab_background_text_inactive": {{ self::rgb(c=subtext0) }},
+      "tab_background_text_incognito": {{ self::rgb(c=subtext1) }},
+      "tab_background_text_incognito_inactive": {{ self::rgb(c=subtext0) }},
+      "tab_text": {{ self::rgb(c=text) }},
+      "toolbar": {{ self::rgb(c=base) }},
+      "toolbar_button_icon": {{ self::rgb(c=flavor.colors[accent]) }},
+      "omnibox_text": {{ self::rgb(c=flavor.colors[accent]) }},
+      "omnibox_background": {{ self::rgb(c=crust) }},
+      "ntp_background": {{ self::rgb(c=base) }},
+      "ntp_link": {{ self::rgb(c=flavor.colors[accent]) }},
+      "ntp_text": {{ self::rgb(c=text) }},
+      "button_background": {{ self::rgb(c=crust) }}
+    }
+  }
+}

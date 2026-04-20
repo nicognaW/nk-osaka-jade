@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Osaka Jade",
+  "description": "Cool-biased jade-forward browser theme.",
+  "version": "0.1.0",
+  "icons": {
+    "16": "images/icon16.png",
+    "48": "images/icon48.png",
+    "128": "images/icon128.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": [8, 16, 13],
+      "frame_inactive": [8, 16, 13],
+      "frame_incognito": [44, 59, 50],
+      "frame_incognito_inactive": [44, 59, 50],
+      "bookmark_text": [193, 196, 151],
+      "tab_background_text": [170, 176, 145],
+      "tab_background_text_inactive": [144, 154, 134],
+      "tab_background_text_incognito": [170, 176, 145],
+      "tab_background_text_incognito_inactive": [144, 154, 134],
+      "tab_text": [193, 196, 151],
+      "toolbar": [17, 28, 24],
+      "toolbar_button_icon": [45, 213, 183],
+      "omnibox_text": [45, 213, 183],
+      "omnibox_background": [8, 16, 13],
+      "ntp_background": [17, 28, 24],
+      "ntp_link": [45, 213, 183],
+      "ntp_text": [193, 196, 151],
+      "button_background": [8, 16, 13]
+    }
+  }
+}
