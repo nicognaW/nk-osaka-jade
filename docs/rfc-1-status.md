@@ -1,6 +1,6 @@
 # RFC 1 Status
 
-This document records the current status of [RFC 1](/Users/nk/dev/src/nk-osaka-jade/rfcs/rfc-1.md) against the repository as implemented today.
+This document records the current status of [RFC 1](../rfcs/rfc-1.md) against the repository as implemented today.
 
 ## Summary
 
@@ -16,41 +16,47 @@ The repository has been rebuilt around the RFC's intended workflow:
 
 The remaining gaps are in validation and polish, not basic implementation scaffolding.
 
-## Completed
+## Scope Notes
 
-- setup phase completed with the full reference workspace, except for optional repos later dropped from scope
+- The RFC listed `catppuccin-ghostty` and `catppuccin-neovim` as optional references.
+- Those optional references were later dropped from active scope because the target apps for v1 are Kitty, Zed, Lazygit, fzf, and Chrome.
+
+## RFC §10 Checklist
+
+- [x] `palette.yml` with all 26 colors exists in [palette.yml](../palette.yml)
+- [ ] every slot justified in [docs/palette-rationale.md](./palette-rationale.md)
+- [x] `just build` / `python3 scripts/build.py` regenerate [dist](../dist)
+- [ ] all five apps themed, installed, and daily-driven for one full work week without issue
+- [ ] contrast audit passes as a completed RFC deliverable
+- [ ] README has installation instructions per app
+- [ ] README has one screenshot per app
+- [ ] repo published in the intended namespace
+
+## Implementation Completed
+
+- setup phase completed with the reference workspace
 - understanding phase completed across Whiskers, Catppuccin palette/docs, and the five target app templates
-- single dark `osaka-jade` palette defined in [palette.yml](/Users/nk/dev/src/nk-osaka-jade/palette.yml)
-- Whiskers-based generation implemented in [scripts/build.py](/Users/nk/dev/src/nk-osaka-jade/scripts/build.py)
-- validation script implemented in [scripts/validate_palette.py](/Users/nk/dev/src/nk-osaka-jade/scripts/validate_palette.py)
-- source templates implemented for Kitty, Zed, Lazygit, fzf, and Chrome in [templates](/Users/nk/dev/src/nk-osaka-jade/templates)
-- generated artifacts committed under [dist](/Users/nk/dev/src/nk-osaka-jade/dist)
-- CI scaffold added in [.github/workflows/build.yml](/Users/nk/dev/src/nk-osaka-jade/.github/workflows/build.yml)
-- Zed theme generation bugs found during review and fixed
+- single dark `osaka-jade` palette defined in [palette.yml](../palette.yml)
+- Whiskers-based generation implemented in [scripts/build.py](../scripts/build.py)
+- validation script implemented in [scripts/validate_palette.py](../scripts/validate_palette.py)
+- source templates implemented for Kitty, Zed, Lazygit, fzf, and Chrome in [templates](../templates)
+- generated artifacts committed under [dist](../dist)
+- CI scaffold added in [build.yml](../.github/workflows/build.yml)
 
-## Verified Locally
+## Remaining Work
 
-- `python3 scripts/validate_palette.py` passes
-- `python3 scripts/build.py` passes
-- generated Zed and Chrome JSON parse successfully
-- generated Lazygit YAML parses successfully
-- generated fzf shell file passes `sh -n`
-- generated Zed theme now places syntax rules under `style.syntax`, which matches upstream Zed theme structure
-
-## Not Yet Complete
-
-- full runtime verification in all five target apps
-- screenshot sheet in `docs/screenshots/`
-- contrast and readability iteration based on real use across the apps
-- one full work week of daily-driver validation
-- final README/install polish with screenshots per app
+- finish per-slot rationale in [docs/palette-rationale.md](./palette-rationale.md) so it fully matches the RFC standard
+- complete app-by-app runtime verification in Kitty, Zed, Lazygit, fzf, and Chrome
+- add screenshot coverage under [docs/screenshots](./screenshots)
+- complete contrast/readability audit as a tracked deliverable
+- daily-drive the theme for one full work week
+- fold screenshot-based findings back into the palette and templates if needed
 
 ## Important Upstream Drift
 
 RFC 1 could not be followed literally in every detail because upstream changed:
 
 - `cargo install whiskers` is stale; current Whiskers had to be installed from the cloned upstream source
-- current Whiskers exposes built-in Catppuccin flavors only, so Osaka Jade is rendered through full `mocha` color overrides
 - some paths and repo names referenced in the RFC no longer match current upstream layouts
 
 ## Current Assessment
