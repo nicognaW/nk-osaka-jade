@@ -9,7 +9,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parent.parent
-PALETTE_PATH = ROOT / "palette.yml"
+PALETTE_PATH = ROOT / "palette.json"
 HEX_RE = re.compile(r"^#[0-9A-Fa-f]{6}$")
 SLOTS = [
     "rosewater", "flamingo", "pink", "mauve", "red", "maroon", "peach",

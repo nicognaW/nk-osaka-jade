@@ -10,10 +10,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: cargo install --git https://github.com/catppuccin/whiskers --tag v2.9.0 --bin whiskers
       - run: python3 scripts/validate_palette.py
       - run: python3 scripts/build.py
-      - run: git diff --exit-code -- dist
+      - run: test -z "$(git status --porcelain --untracked-files=all -- dist)"

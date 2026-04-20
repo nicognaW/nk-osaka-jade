@@ -11,7 +11,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parent.parent
-PALETTE_PATH = ROOT / "palette.yml"
+PALETTE_PATH = ROOT / "palette.json"
 DIST_DIR = ROOT / "dist"
 TEMPLATES = [
     "templates/kitty.tera",
@@ -40,6 +40,7 @@ def make_color_overrides(palette: dict) -> dict:
 def run() -> None:
     palette = load_palette()
     overrides = make_color_overrides(palette)
+    frontmatter_overrides = {"version": palette["version"]}
 
     shutil.rmtree(DIST_DIR, ignore_errors=True)
     DIST_DIR.mkdir(parents=True, exist_ok=True)
@@ -48,6 +49,10 @@ def run() -> None:
         json.dump(overrides, handle)
         handle.flush()
         overrides_path = handle.name
+    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as handle:
+        json.dump(frontmatter_overrides, handle)
+        handle.flush()
+        frontmatter_overrides_path = handle.name
 
     try:
         for template in TEMPLATES:
@@ -59,12 +64,15 @@ def run() -> None:
                     "mocha",
                     "--color-overrides",
                     overrides_path,
+                    "--overrides",
+                    frontmatter_overrides_path,
                 ],
                 cwd=ROOT,
                 check=True,
             )
     finally:
         Path(overrides_path).unlink(missing_ok=True)
+        Path(frontmatter_overrides_path).unlink(missing_ok=True)
 
     normalize_zed_theme()
 

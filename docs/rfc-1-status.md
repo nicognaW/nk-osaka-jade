@@ -23,7 +23,7 @@ The remaining gaps are in validation and polish, not basic implementation scaffo
 
 ## RFC §10 Checklist
 
-- [x] `palette.yml` with all 26 colors exists in [palette.yml](../palette.yml)
+- [x] `palette.json` with all 26 colors exists in [palette.json](../palette.json)
 - [ ] every slot justified in [docs/palette-rationale.md](./palette-rationale.md)
 - [x] `just build` / `python3 scripts/build.py` regenerate [dist](../dist)
 - [ ] all five apps themed, installed, and daily-driven for one full work week without issue
@@ -36,7 +36,7 @@ The remaining gaps are in validation and polish, not basic implementation scaffo
 
 - setup phase completed with the reference workspace
 - understanding phase completed across Whiskers, Catppuccin palette/docs, and the five target app templates
-- single dark `osaka-jade` palette defined in [palette.yml](../palette.yml)
+- single dark `osaka-jade` palette defined in [palette.json](../palette.json)
 - Whiskers-based generation implemented in [scripts/build.py](../scripts/build.py)
 - validation script implemented in [scripts/validate_palette.py](../scripts/validate_palette.py)
 - source templates implemented for Kitty, Zed, Lazygit, fzf, and Chrome in [templates](../templates)

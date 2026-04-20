@@ -4,7 +4,7 @@ Osaka Jade extended to a Catppuccin-compatible 26-slot palette and shipped acros
 
 ## Repo Layout
 
-- `palette.yml`: single-source palette definition for the `osaka-jade` dark flavor
+- `palette.json`: single-source palette definition for the `osaka-jade` dark flavor
 - `templates/`: Whiskers templates adapted from the upstream Catppuccin ports
 - `dist/`: generated installable artifacts
 - `scripts/build.py`: renders `dist/` via `whiskers` using Osaka Jade color overrides
