@@ -1,0 +1,26 @@
+---
+whiskers:
+  version: ^2.9.0
+  filename: "dist/codex/osaka-jade.json"
+accent: "teal"
+---
+{
+  "codeThemeId": "osaka-jade",
+  "theme": {
+    "accent": "#{{ flavor.colors[accent].hex }}",
+    "contrast": 60,
+    "fonts": {
+      "code": null,
+      "ui": null
+    },
+    "ink": "#{{ text.hex }}",
+    "opaqueWindows": false,
+    "semanticColors": {
+      "diffAdded": "#{{ green.hex }}",
+      "diffRemoved": "#{{ red.hex }}",
+      "skill": "#{{ mauve.hex }}"
+    },
+    "surface": "#{{ base.hex }}"
+  },
+  "variant": "dark"
+}

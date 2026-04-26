@@ -11,7 +11,7 @@
   <a href="https://github.com/nicognaW/nk-osaka-jade/blob/main/LICENSE"><img src="https://img.shields.io/github/license/nicognaW/nk-osaka-jade?style=for-the-badge"></a>
 </p>
 
-`nk-osaka-jade` brings Osaka Jade to Kitty, Zed, Lazygit, fzf, and Chrome from one source palette.
+`nk-osaka-jade` brings Osaka Jade to Kitty, Zed, Lazygit, fzf, Chrome, and Codex from one source palette.
 
 ## Credits
 
@@ -31,6 +31,7 @@ That means some colors are intentionally different from the original theme.
 - Lazygit
 - fzf
 - Chrome
+- Codex
 
 ## Files
 
@@ -59,6 +60,7 @@ just build
 - Lazygit: use `dist/lazygit/osaka-jade.yml`
 - fzf: source `dist/fzf/osaka-jade.sh`
 - Chrome: load `dist/chrome/` as an unpacked theme
+- Codex: import `dist/codex/osaka-jade.codex-theme`
 
 ## License
 

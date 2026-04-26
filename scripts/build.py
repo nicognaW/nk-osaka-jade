@@ -18,6 +18,7 @@ TEMPLATES = [
     "templates/fzf.tera",
     "templates/lazygit.tera",
     "templates/chrome.tera",
+    "templates/codex.tera",
     "templates/zed.tera",
 ]
 HEX_COLOR_RE = re.compile(r"^[0-9a-f]{6}([0-9a-f]{2})?$")
@@ -75,6 +76,7 @@ def run() -> None:
         Path(frontmatter_overrides_path).unlink(missing_ok=True)
 
     normalize_zed_theme()
+    write_codex_export()
 
     chrome_images = ROOT / "dist" / "chrome" / "images"
     chrome_images.mkdir(parents=True, exist_ok=True)
@@ -99,12 +101,27 @@ def normalize_zed_theme() -> None:
     zed_path.write_text(json.dumps(normalized, indent=2) + "\n")
 
 
+def write_codex_export() -> None:
+    codex_path = ROOT / "dist" / "codex" / "osaka-jade.json"
+    export_path = ROOT / "dist" / "codex" / "osaka-jade.codex-theme"
+    data = json.loads(codex_path.read_text())
+    payload = json.dumps(data, separators=(",", ":"))
+    export_path.write_text(f"codex-theme-v1:{payload}\n")
+
+
 def validate_generated_json() -> None:
     for path in [
         ROOT / "dist" / "zed" / "osaka-jade.json",
         ROOT / "dist" / "chrome" / "manifest.json",
+        ROOT / "dist" / "codex" / "osaka-jade.json",
     ]:
         json.loads(path.read_text())
+
+    codex_export = (ROOT / "dist" / "codex" / "osaka-jade.codex-theme").read_text().strip()
+    prefix = "codex-theme-v1:"
+    if not codex_export.startswith(prefix):
+        raise ValueError("Codex theme export is missing codex-theme-v1 prefix")
+    json.loads(codex_export.removeprefix(prefix))
 
 
 if __name__ == "__main__":

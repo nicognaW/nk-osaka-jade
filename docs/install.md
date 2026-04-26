@@ -19,3 +19,7 @@ Source `dist/fzf/osaka-jade.sh` from your shell rc, or append its `FZF_DEFAULT_O
 ## Chrome
 
 Load `dist/chrome/` as an unpacked extension.
+
+## Codex
+
+Import `dist/codex/osaka-jade.codex-theme` as a custom Codex theme.
