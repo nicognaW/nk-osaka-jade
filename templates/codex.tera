@@ -5,7 +5,7 @@ whiskers:
 accent: "teal"
 ---
 {
-  "codeThemeId": "osaka-jade",
+  "codeThemeId": "codex",
   "theme": {
     "accent": "#{{ flavor.colors[accent].hex }}",
     "contrast": 60,
